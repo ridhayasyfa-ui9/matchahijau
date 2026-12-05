@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matcha Hijau – Bubuk, Minuman &amp; Perlengkapan Matcha</title>
+<meta name="description" content="Bubuk matcha pilihan, minuman matcha segar, dan perlengkapan seduh. Pesan langsung lewat WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍵</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--teh:#1F3A28;--daun:#4E6F2A;--matcha:#7E9F3A;--busa:#C9DB8E;--susu:#F1F4E8;--arang:#20261F;--sakura:#F2C6C9;--adzuki:#8A3B3B;
+--display:'Fraunces',Georgia,serif;--body:'Zen Maru Gothic','Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--susu);color:var(--arang);line-height:1.7;font-size:17px}
+img{display:block;width:100%;height:100%;object-fit:cover;background:#b8c98a}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sakura);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:30;transition:background .3s}
+header.solid{background:#1F3A28f2;backdrop-filter:blur(8px)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.brand{font-family:var(--display);font-weight:800;font-size:23px;text-decoration:none;color:#fff}
+.brand span{color:var(--busa)}
+nav a{margin-left:24px;text-decoration:none;font-weight:700;font-size:15px;color:#fff}
+nav a:hover{color:var(--busa)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--teh)}
+.hero>img{position:absolute;inset:0;animation:zoom 14s ease-out 1 both}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0f2417aa 0%,#0f241744 35%,#0f2417f0 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:70px;padding-top:140px}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(46px,9vw,108px);line-height:1;letter-spacing:-.02em;max-width:9em}
+.hero p{max-width:30em;margin:22px 0 30px;font-size:20px;color:#F1F4E8e6}
+.btn{display:inline-block;background:var(--busa);color:var(--teh);font-family:inherit;font-weight:700;font-size:16px;padding:15px 30px;border:0;border-radius:999px;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--sakura);transform:translateY(-2px)}
+.btn.ghost{background:#ffffff1f;color:#fff;backdrop-filter:blur(6px);box-shadow:inset 0 0 0 1.5px #ffffff88;margin-left:10px}
+.btn.ghost:hover{background:#fff;color:var(--teh)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:44px}
+.chips div{background:#ffffff1c;backdrop-filter:blur(10px);border:1px solid #ffffff44;border-radius:16px;padding:12px 18px;font-size:14px;line-height:1.4}
+.chips b{display:block;font-family:var(--display);font-size:19px;color:var(--busa)}
+
+section{padding:96px 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,5vw,50px);line-height:1.1;color:var(--teh);margin-bottom:12px}
+.sub{max-width:34em;margin-bottom:38px}
+
+/* cerita */
+.cerita .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.kolase{position:relative;height:520px}
+.kolase div{position:absolute;border-radius:200px 200px 24px 24px;overflow:hidden;box-shadow:0 24px 50px #1F3A2840}
+.kolase .a{inset:0 22% 14% 0}
+.kolase .b{inset:34% 0 0 38%;border-radius:24px 24px 200px 200px;border:8px solid var(--susu)}
+.cerita ul{list-style:none;margin-top:24px}
+.cerita li{padding:12px 0 12px 34px;border-top:1px solid #20261F22;position:relative}
+.cerita li::before{content:"";position:absolute;left:0;top:20px;width:16px;height:16px;border-radius:50% 0 50% 0;background:var(--matcha)}
+
+/* grade */
+.grade{display:grid;grid-template-columns:repeat(3,1fr);border-radius:24px;overflow:hidden}
+.grade div{padding:34px 26px 40px}
+.grade div:nth-child(1){background:#4E6F2A;color:#fff}
+.grade div:nth-child(2){background:#8BAA46;color:var(--teh)}
+.grade div:nth-child(3){background:#CFDD9A;color:var(--teh)}
+.grade h3{font-family:var(--display);font-size:24px;margin-bottom:6px}
+.grade p{font-size:15px}
+
+/* produk */
+#produk{background:#fff;border-block:1px solid #20261F1a}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{font-family:inherit;font-weight:700;font-size:15px;padding:10px 22px;border-radius:999px;cursor:pointer;border:2px solid var(--teh);background:transparent;color:var(--teh)}
+.tabs button[aria-selected="true"]{background:var(--teh);color:var(--susu)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:24px}
+.kartu{background:var(--susu);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px #1F3A281a}
+.foto{aspect-ratio:4/5;overflow:hidden}
+.foto img{transition:transform .6s}
+.kartu:hover .foto img{transform:scale(1.07)}
+.isi{padding:16px 18px 20px;display:flex;flex-direction:column;flex:1}
+.nama{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.25}
+.desk{font-size:14px;opacity:.75;line-height:1.5;margin:4px 0 12px;flex:1}
+.bawah{display:flex;justify-content:space-between;align-items:center}
+.harga{font-weight:700;color:var(--daun)}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:34px;height:34px;border-radius:50%;border:2px solid var(--teh);background:transparent;font-size:19px;font-weight:700;cursor:pointer;color:var(--teh)}
+.qty button:hover{background:var(--matcha);border-color:var(--matcha);color:#fff}
+.qty output{min-width:20px;text-align:center;font-weight:700}
+.keranjang{margin-top:34px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--teh);color:var(--susu);padding:22px 28px;border-radius:22px}
+.keranjang strong{font-family:var(--display);font-size:30px;display:block;line-height:1.2}
+#pesan{margin-top:12px;font-size:14px;min-height:1.5em}
+
+/* seduh */
+.seduh .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.seduh .poto{border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 24px 50px #1F3A2840}
+.langkah{counter-reset:l;list-style:none}
+.langkah li{counter-increment:l;padding:20px 0 20px 64px;border-bottom:1px solid #20261F22;position:relative}
+.langkah li::before{content:counter(l);position:absolute;left:0;top:18px;width:44px;height:44px;border-radius:50%;background:var(--sakura);color:var(--adzuki);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:20px}
+.langkah h3{font-family:var(--display);font-size:21px;color:var(--teh)}
+
+/* ulasan */
+.ulasan{background:var(--teh);color:var(--susu)}
+.ulasan h2{color:#fff}
+.ulasan .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.ulasan blockquote{background:#ffffff12;border:1px solid #ffffff26;border-radius:22px;padding:26px}
+.ulasan blockquote p{font-family:var(--display);font-size:19px;line-height:1.5;margin-bottom:14px}
+.ulasan cite{font-style:normal;font-size:14px;color:var(--busa)}
+
+.formulasan{margin-top:34px;background:#ffffff12;border:1px solid #ffffff26;border-radius:22px;padding:26px;max-width:620px}
+.formulasan h3{font-family:var(--display);font-size:22px;margin-bottom:10px;color:#fff}
+.formulasan label{display:block;font-size:14px;margin:12px 0 4px;color:var(--busa)}
+.formulasan input,.formulasan select,.formulasan textarea{width:100%;font-family:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:0;background:var(--susu);color:var(--arang)}
+.formulasan .btn{margin-top:18px}
+#uPesan{margin-top:12px;font-size:14px;min-height:1.5em;color:var(--busa)}
+.kosong{grid-column:1/-1;opacity:.85}
+.bintang{color:var(--busa);letter-spacing:2px;font-size:16px;margin-bottom:8px}
+/* cta */
+.cta{position:relative;color:#fff;text-align:center;padding:120px 0;overflow:hidden;background:var(--teh)}
+.cta>img{position:absolute;inset:0}
+.cta::after{content:"";position:absolute;inset:0;background:#0f2417b8}
+.cta .wrap{position:relative;z-index:2}
+.cta h2{color:#fff;max-width:14em;margin:0 auto 24px}
+
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px}
+.info h3{font-family:var(--display);font-size:22px;color:var(--teh);margin-bottom:8px}
+.info table{width:100%;border-collapse:collapse}
+.info td{padding:6px 0;border-bottom:1px solid #20261F1f}
+.info td:last-child{text-align:right;font-weight:700}
+footer{background:#142619;color:#F1F4E8b3;text-align:center;padding:32px 20px;font-size:14px}
+footer a{color:var(--busa)}
+
+/* bar keranjang */
+.bar{position:fixed;left:50%;bottom:18px;transform:translate(-50%,140%);z-index:40;background:var(--teh);color:#fff;border-radius:999px;padding:10px 12px 10px 24px;display:flex;gap:18px;align-items:center;box-shadow:0 12px 34px #0006;transition:transform .35s}
+.bar.on{transform:translate(-50%,0)}
+.bar b{font-family:var(--display);font-size:19px}
+.bar .btn{padding:11px 22px}
+
+@media(max-width:760px){
+ .cerita .wrap,.seduh .wrap{grid-template-columns:1fr}
+ .kolase{height:420px}
+ .grade{grid-template-columns:1fr}
+ nav a:not(.pesan){display:none}
+ .btn.ghost{margin:12px 0 0}
+ section{padding:70px 0}
+ .grid{grid-template-columns:repeat(2,1fr);gap:14px}
+ .isi{padding:12px}
+ .nama{font-size:16px}
+ .bawah{flex-direction:column;align-items:flex-start;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){.hero>img{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <a class="brand" href="#">Matcha <span>Hijau</span></a>
+    <nav><a href="#produk">Produk</a><a href="#seduh">Cara seduh</a><a href="#info">Kontak</a><a class="pesan" href="#produk">Pesan</a></nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <img src="https://images.unsplash.com/photo-1589698272390-0501a07619bb?fm=jpg&q=70&w=2000&auto=format&fit=crop" alt="Matcha dikocok dengan chasen bambu di dalam mangkuk">
+  <div class="wrap">
+    <h1>Hijau pekat, busa halus, tenang.</h1>
+    <p>Bubuk matcha pilihan dan minuman matcha yang dibuat segar saat dipesan. Seduh sendiri di rumah, atau biar kami yang kocokkan.</p>
+    <a class="btn" href="#produk">Pesan sekarang</a>
+    <a class="btn ghost" href="#seduh">Cara menyeduh</a>
+    <div class="chips">
+      <div><b>3 tingkat</b>Ceremonial, Daily, Culinary</div>
+      <div><b>Dibuat segar</b>Minuman dikocok saat dipesan</div>
+      <div><b>Kirim ke seluruh Indonesia</b>Bubuk dan perlengkapan</div>
+    </div>
+  </div>
+</div>
+
+<section class="cerita">
+  <div class="wrap">
+    <div class="kolase" aria-hidden="true">
+      <div class="a"><img src="https://images.unsplash.com/photo-1565802700474-1c8b57596859?fm=jpg&q=70&w=900&auto=format&fit=crop" alt="" loading="lazy"></div>
+      <div class="b"><img src="https://images.unsplash.com/photo-1717603545758-88cc454db69b?fm=jpg&q=70&w=800&auto=format&fit=crop" alt="" loading="lazy"></div>
+    </div>
+    <div>
+      <h2>Matcha yang benar-benar terasa matcha</h2>
+      <p>Kami menjual matcha untuk orang yang suka rasanya: manis alami di awal, sedikit umami, dan pahit yang bersih di akhir. Tidak perlu banyak gula untuk menutupinya.</p>
+      <ul>
+        <li>Bubuk halus yang larut rata, tidak menggumpal.</li>
+        <li>Warna hijau cerah, tanda bubuk masih segar.</li>
+        <li>Tersedia untuk diminum, dicampur susu, atau untuk membuat kue.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Pilih sesuai cara Anda memakainya</h2>
+    <p class="sub">Makin cerah hijaunya, makin cocok untuk diminum langsung.</p>
+    <div class="grade">
+      <div><h3>Ceremonial</h3><p>Hijau cerah, manis dan lembut. Diseduh dengan air saja, tanpa tambahan.</p></div>
+      <div><h3>Daily</h3><p>Seimbang. Cocok untuk latte, es matcha, dan minuman harian dengan susu.</p></div>
+      <div><h3>Culinary</h3><p>Rasa lebih kuat dan sedikit pahit. Untuk kue, cookies, dan es krim.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="produk">
+  <div class="wrap">
+    <h2>Produk</h2>
+    <p class="sub">Pilih jumlahnya, lalu kirim pesanan ke WhatsApp. Kami konfirmasi stok dan ongkir.</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="grid" id="daftar"></div>
+    <div class="keranjang">
+      <div>Total pesanan<strong id="total">Rp0</strong></div>
+      <button class="btn" id="kirim" type="button">Kirim pesanan ke WhatsApp</button>
+    </div>
+    <p id="pesan" role="status"></p>
+  </div>
+</section>
+
+<section class="seduh">
+  <div class="wrap" id="seduh">
+    <div class="poto"><img src="https://images.unsplash.com/photo-1589698272390-0501a07619bb?fm=jpg&q=70&w=1000&auto=format&fit=crop" alt="Chasen bambu mengocok matcha" loading="lazy" style="object-position:30% 50%"></div>
+    <div>
+      <h2>Menyeduh matcha di rumah</h2>
+      <p class="sub">Tiga langkah, tidak sampai lima menit.</p>
+      <ol class="langkah">
+        <li><h3>Ayak bubuknya</h3><p>Ayak 2 gram matcha (sekitar satu sendok bambu penuh) ke mangkuk supaya tidak menggumpal.</p></li>
+        <li><h3>Tuang air hangat</h3><p>Tambahkan 60 ml air sekitar 80°C. Air mendidih membuat matcha jadi pahit.</p></li>
+        <li><h3>Kocok bentuk huruf M</h3><p>Kocok dengan chasen cepat sampai berbusa halus. Minum langsung, atau tuang ke susu dan es.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="ulasan">
+  <div class="wrap">
+    <h2>Kata pelanggan</h2>
+    <p class="sub">Sudah pernah mencoba? Tulis ulasan Anda. Kami baca dulu, lalu kami tampilkan di sini.</p>
+    <div class="grid" id="ulasanList"></div>
+    <div class="formulasan">
+      <h3>Tulis ulasan Anda</h3>
+      <label for="uNama">Nama</label>
+      <input id="uNama" type="text" maxlength="40" placeholder="Nama Anda">
+      <label for="uBintang">Nilai</label>
+      <select id="uBintang">
+        <option value="5">★★★★★ Sangat suka</option><option value="4">★★★★☆ Suka</option>
+        <option value="3">★★★☆☆ Cukup</option><option value="2">★★☆☆☆ Kurang</option><option value="1">★☆☆☆☆ Tidak suka</option>
+      </select>
+      <label for="uTeks">Ulasan</label>
+      <textarea id="uTeks" rows="4" maxlength="400" placeholder="Ceritakan pengalaman Anda"></textarea>
+      <button class="btn" id="kirimUlasan" type="button">Kirim ulasan</button>
+      <p id="uPesan" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <img src="https://images.unsplash.com/photo-1765162007486-4ea2f744e55a?fm=jpg&q=70&w=1800&auto=format&fit=crop" alt="" loading="lazy">
+  <div class="wrap">
+    <h2>Siap untuk secangkir matcha pertama Anda?</h2>
+    <a class="btn" href="#produk">Pilih produk</a>
+  </div>
+</div>
+
+<section id="info">
+  <div class="wrap">
+    <h2>Kontak &amp; jam layanan</h2>
+    <p class="sub">Pesan lewat WhatsApp selama jam layanan. Kami balas secepatnya.</p>
+    <div class="info">
+      <div><h3>Jam layanan</h3><table><tr><td>Senin – Jumat</td><td>09.00 – 22.00</td></tr><tr><td>Sabtu – Minggu</td><td>09.00 – 00.00</td></tr></table></div>
+      <div><h3>Alamat</h3><p>Jl. M.T. Haryono No. 09</p><p><a href="https://maps.google.com/?q=Jl.+M.T.+Haryono+No.+09+Tanjung+Balai+Karimun" target="_blank" rel="noopener"><b>Buka di Google Maps</b></a></p></div>
+      <div><h3>Hubungi kami</h3><p>WhatsApp: <b>0137-1707-589</b></p><p>Bisa kirim ke seluruh Indonesia untuk bubuk dan perlengkapan.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>&copy; <span id="tahun"></span> Matcha Hijau. Foto dari <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>. Ganti dengan foto produk Anda sendiri.</footer>
+
+<div class="bar" id="bar"><span>Total <b id="total2">Rp0</b></span><button class="btn" id="kirim2" type="button">Pesan via WhatsApp</button></div>
+
+<script>
+// ====== UBAH DATA DI SINI ======
+const NOMOR_WA = "621371707589"; // format internasional, tanpa + dan tanpa 0 di depan
+const U = id => `https://images.unsplash.com/photo-${id}?fm=jpg&q=70&w=700&auto=format&fit=crop`;
+const F = {
+  whisk:"1589698272390-0501a07619bb", powder:"1565802700474-1c8b57596859", stick:"1717603545586-208c9d67fcbe",
+  latte:"1717603545758-88cc454db69b", iced:"1751563721808-3b81940b88f7", straw:"1749280447307-31a68eb38673", milk:"1775846933630-3c1531299e5a"
+};
+const MENU = [
+  {k:"Bubuk", f:F.whisk,  p:"50% 50%", nama:"Ceremonial Matcha 30 g",  desk:"Hijau cerah, manis, untuk diseduh murni", harga:120000},
+  {k:"Bubuk", f:F.powder, p:"50% 50%", nama:"Daily Matcha 100 g",      desk:"Untuk latte dan minuman harian", harga:95000},
+  {k:"Bubuk", f:F.stick,  p:"50% 40%", nama:"Culinary Matcha 250 g",   desk:"Untuk kue, cookies, dan es krim", harga:140000},
+  {k:"Minuman", f:F.latte, p:"50% 50%", nama:"Matcha Latte",          desk:"Matcha dan susu, panas atau dingin", harga:28000},
+  {k:"Minuman", f:F.iced,  p:"50% 50%", nama:"Iced Matcha",           desk:"Matcha murni di atas es, segar dan ringan", harga:25000},
+  {k:"Minuman", f:F.straw, p:"50% 50%", nama:"Matcha Espresso",       desk:"Matcha latte dengan satu shot espresso", harga:32000},
+  {k:"Minuman", f:F.milk,  p:"50% 50%", nama:"Strawberry Matcha",     desk:"Puree stroberi, susu, dan matcha", harga:32000},
+  {k:"Perlengkapan", f:F.whisk,  p:"20% 50%", nama:"Chasen (kocokan bambu)", desk:"Untuk busa matcha yang halus", harga:65000},
+  {k:"Perlengkapan", f:F.whisk,  p:"80% 70%", nama:"Chawan (mangkuk)",       desk:"Keramik, muat untuk satu porsi seduhan", harga:85000},
+  {k:"Perlengkapan", f:F.powder, p:"20% 80%", nama:"Sendok bambu (chashaku)", desk:"Untuk menakar bubuk matcha", harga:25000}
+];
+// ===============================
+
+const rp = n => "Rp" + n.toLocaleString("id-ID");
+const kategori = [...new Set(MENU.map(m => m.k))];
+const jumlah = MENU.map(() => 0);
+let aktif = kategori[0];
+const tabs = document.getElementById("tabs"), daftar = document.getElementById("daftar");
+
+function gambarTab(){
+  tabs.innerHTML = kategori.map(k => `<button type="button" role="tab" aria-selected="${k===aktif}" data-k="${k}">${k}</button>`).join("");
+}
+function gambarMenu(){
+  daftar.innerHTML = MENU.map((m, i) => m.k !== aktif ? "" : `
+    <article class="kartu">
+      <div class="foto"><img src="${U(m.f)}" alt="${m.nama}" loading="lazy" style="object-position:${m.p}"></div>
+      <div class="isi">
+        <div class="nama">${m.nama}</div><div class="desk">${m.desk}</div>
+        <div class="bawah">
+          <span class="harga">${rp(m.harga)}</span>
+          <div class="qty">
+            <button type="button" aria-label="Kurangi ${m.nama}" data-i="${i}" data-d="-1">−</button>
+            <output aria-live="polite">${jumlah[i]}</output>
+            <button type="button" aria-label="Tambah ${m.nama}" data-i="${i}" data-d="1">+</button>
+          </div>
+        </div>
+      </div>
+    </article>`).join("");
+}
+function total(){
+  const t = MENU.reduce((s, m, i) => s + m.harga * jumlah[i], 0);
+  document.getElementById("total").textContent = rp(t);
+  document.getElementById("total2").textContent = rp(t);
+  document.getElementById("bar").classList.toggle("on", t > 0);
+  return t;
+}
+function kirim(){
+  const baris = MENU.map((m, i) => jumlah[i] ? `- ${m.nama} x${jumlah[i]} = ${rp(m.harga * jumlah[i])}` : null).filter(Boolean);
+  if(!baris.length){
+    document.getElementById("pesan").textContent = "Pilih minimal satu produk dengan tombol + dulu, ya.";
+    return;
+  }
+  const teks = `Halo, saya mau pesan matcha:\n${baris.join("\n")}\n\nTotal: ${rp(total())}\nNama:\nAlamat pengiriman:`;
+  window.open(`https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(teks)}`, "_blank", "noopener");
+}
+
+tabs.addEventListener("click", e => {
+  const b = e.target.closest("button[data-k]"); if(!b) return;
+  aktif = b.dataset.k; gambarTab(); gambarMenu();
+
+// ====== ULASAN PELANGGAN ======
+// Ulasan baru masuk lewat WhatsApp. Kalau sudah Anda setujui, tambahkan satu baris di bawah ini.
+// Contoh: {nama:"Dina", bintang:5, teks:"Matcha-nya enak dan tidak pahit."},
+const ULASAN = [
+];
+function gambarUlasan(){
+  const wadah = document.getElementById("ulasanList");
+  wadah.innerHTML = "";
+  if(!ULASAN.length){
+    const p = document.createElement("p"); p.className = "kosong";
+    p.textContent = "Belum ada ulasan. Jadilah yang pertama menulis ulasan di bawah ini.";
+    wadah.appendChild(p); return;
+  }
+  ULASAN.forEach(u => {
+    const q = document.createElement("blockquote");
+    const b = document.createElement("div"); b.className = "bintang";
+    b.textContent = "★".repeat(u.bintang) + "☆".repeat(5 - u.bintang);
+    const t = document.createElement("p"); t.textContent = u.teks;
+    const c = document.createElement("cite"); c.textContent = u.nama;
+    q.append(b, t, c); wadah.appendChild(q);
+  });
+}
+document.getElementById("kirimUlasan").addEventListener("click", () => {
+  const nama = document.getElementById("uNama").value.trim();
+  const teks = document.getElementById("uTeks").value.trim();
+  const n = +document.getElementById("uBintang").value;
+  const pesan = document.getElementById("uPesan");
+  if(!nama || !teks){ pesan.textContent = "Isi nama dan ulasan Anda dulu, ya."; return; }
+  const isi = `Halo, saya mau kirim ulasan:\nNama: ${nama}\nNilai: ${"★".repeat(n)}${"☆".repeat(5 - n)} (${n}/5)\nUlasan: ${teks}`;
+  window.open(`https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(isi)}`, "_blank", "noopener");
+  pesan.textContent = "Terima kasih! Setelah WhatsApp terbuka, tekan kirim. Ulasan Anda akan kami tampilkan di sini.";
+});
+gambarUlasan();
+});
+daftar.addEventListener("click", e => {
+  const b = e.target.closest("button[data-i]"); if(!b) return;
+  const i = +b.dataset.i;
+  jumlah[i] = Math.max(0, jumlah[i] + +b.dataset.d);
+  b.parentElement.querySelector("output").textContent = jumlah[i];
+  document.getElementById("pesan").textContent = "";
+  total();
+});
+document.getElementById("kirim").addEventListener("click", kirim);
+document.getElementById("kirim2").addEventListener("click", kirim);
+
+// header jadi solid saat di-scroll
+const hd = document.getElementById("top");
+addEventListener("scroll", () => hd.classList.toggle("solid", scrollY > 60), {passive:true});
+
+gambarTab(); gambarMenu();
+document.getElementById("tahun").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
