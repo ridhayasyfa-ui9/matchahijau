@@ -380,7 +380,7 @@ document.getElementById("kirimUlasan").addEventListener("click", () => {
   const pesan = document.getElementById("uPesan");
   if(!nama || !teks){ pesan.textContent = "Isi nama dan ulasan Anda dulu, ya."; return; }
   const isi = `Halo, saya mau kirim ulasan:\nNama: ${nama}\nNilai: ${"★".repeat(n)}${"☆".repeat(5 - n)} (${n}/5)\nUlasan: ${teks}`;
-  window.open(`https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(isi)}`, "_blank", "noopener");
+  window.open(`https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(081371707589)}`, "_blank", "noopener");
   pesan.textContent = "Terima kasih! Setelah WhatsApp terbuka, tekan kirim. Ulasan Anda akan kami tampilkan di sini.";
 });
 gambarUlasan();
